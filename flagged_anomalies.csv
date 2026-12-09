@@ -1,0 +1,13 @@
+month,department,account,rules_hit,reasons,budget_aed,actual_aed,variance_aed,variance_pct,z_score
+2025-11,IT,Consulting,4,"Large variance (+304.6%) | Statistical outlier (z=3.17) | Round-number payment AED 63,000 (NewTech Solutions FZE) | One-time vendor NewTech Solutions FZE",21000.0,84975.58,63975.58,304.65,3.17
+2025-09,HR,Consulting,3,"Large variance (+243.9%) | Statistical outlier (z=3.17) | Round-number payment AED 36,800 (Gulf Advisory)",14700.0,50560.3,35860.3,243.95,3.17
+2025-07,Sales,Travel,3,"Large variance (+115.7%) | Statistical outlier (z=3.16) | Round-number payment AED 17,400 (Emirates Travel)",14500.0,31275.52,16775.52,115.69,3.16
+2025-06,IT,Software Licenses,3,Large variance (+78.0%) | Statistical outlier (z=3.16) | Duplicate invoice INV-000960,15700.0,27940.9,12240.9,77.97,3.16
+2025-03,Marketing,Marketing Spend,3,"Large variance (+77.7%) | Statistical outlier (z=3.12) | Round-number payment AED 23,600 (Gulf Ads LLC)",29500.0,52419.27,22919.27,77.69,3.12
+2025-10,Finance,Office Supplies,2,Large variance (-72.9%) | Statistical outlier (z=-3.05),3300.0,893.92,-2406.08,-72.91,-3.05
+2025-08,Operations,Utilities,2,Large variance (+59.4%) | Statistical outlier (z=2.95),10300.0,16417.68,6117.68,59.39,2.95
+2025-12,Sales,Salaries,2,Large variance (+24.8%) | Statistical outlier (z=2.65),118500.0,147893.23,29393.23,24.8,2.65
+2025-12,HR,Marketing Spend,1,Large variance (-12.0%),21200.0,18663.51,-2536.49,-11.96,-1.51
+2025-07,Sales,Consulting,1,Large variance (-11.5%),24500.0,21686.14,-2813.86,-11.49,-1.94
+2025-01,Sales,Rent,1,Large variance (+10.2%),29100.0,32079.25,2979.25,10.24,1.04
+2025-05,IT,Software Licenses,1,Duplicate invoice INV-000960,16100.0,16131.16,31.16,0.19,-0.33

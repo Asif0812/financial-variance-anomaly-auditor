@@ -1,0 +1,9 @@
+month,department,account,anomaly_type
+2025-03,Marketing,Marketing Spend,extra
+2025-05,IT,Software Licenses,duplicate
+2025-07,Sales,Travel,extra
+2025-08,Operations,Utilities,extra
+2025-09,HR,Consulting,extra
+2025-10,Finance,Office Supplies,cut
+2025-11,IT,Consulting,extra
+2025-12,Sales,Salaries,extra

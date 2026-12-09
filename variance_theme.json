@@ -1,0 +1,16 @@
+{
+  "name": "Variance Auditor",
+  "dataColors": ["#38BDF8", "#EF4444", "#22C55E", "#F59E0B", "#A78BFA", "#14B8A6", "#F472B6", "#94A3B8"],
+  "background": "#1E293B",
+  "foreground": "#E2E8F0",
+  "tableAccent": "#38BDF8",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#E2E8F0" } }, "fontSize": 12 }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#1E293B" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#334155" } }, "radius": 8 }]
+      }
+    }
+  }
+}

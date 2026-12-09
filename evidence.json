@@ -1,0 +1,557 @@
+[
+  {
+    "case_id": 1,
+    "month": "2025-11",
+    "department": "IT",
+    "account": "Consulting",
+    "budget_aed": 21000.0,
+    "actual_aed": 84975.58,
+    "variance_pct": 304.65,
+    "rules_triggered": "Large variance (+304.6%) | Statistical outlier (z=3.17) | Round-number payment AED 63,000 (NewTech Solutions FZE) | One-time vendor NewTech Solutions FZE",
+    "last_3_months_avg_actual": 21918.45,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-002298",
+        "date": "2025-11-10",
+        "vendor": "NewTech Solutions FZE",
+        "amount_aed": 63000.0,
+        "description": "Implementation services"
+      },
+      {
+        "invoice_no": "INV-002295",
+        "date": "2025-11-21",
+        "vendor": "Deloitte ME",
+        "amount_aed": 13339.5,
+        "description": "Consulting payment"
+      },
+      {
+        "invoice_no": "INV-002294",
+        "date": "2025-11-30",
+        "vendor": "KPMG Lower Gulf",
+        "amount_aed": 4308.29,
+        "description": "Consulting payment"
+      },
+      {
+        "invoice_no": "INV-002293",
+        "date": "2025-11-23",
+        "vendor": "KPMG Lower Gulf",
+        "amount_aed": 3626.85,
+        "description": "Consulting payment"
+      },
+      {
+        "invoice_no": "INV-002296",
+        "date": "2025-11-07",
+        "vendor": "Deloitte ME",
+        "amount_aed": 610.04,
+        "description": "Consulting payment"
+      }
+    ]
+  },
+  {
+    "case_id": 2,
+    "month": "2025-09",
+    "department": "HR",
+    "account": "Consulting",
+    "budget_aed": 14700.0,
+    "actual_aed": 50560.3,
+    "variance_pct": 243.95,
+    "rules_triggered": "Large variance (+243.9%) | Statistical outlier (z=3.17) | Round-number payment AED 36,800 (Gulf Advisory)",
+    "last_3_months_avg_actual": 14691.18,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-001891",
+        "date": "2025-09-02",
+        "vendor": "Gulf Advisory",
+        "amount_aed": 36800.0,
+        "description": "Consulting fee"
+      },
+      {
+        "invoice_no": "INV-001890",
+        "date": "2025-09-28",
+        "vendor": "KPMG Lower Gulf",
+        "amount_aed": 5307.84,
+        "description": "Consulting payment"
+      },
+      {
+        "invoice_no": "INV-001888",
+        "date": "2025-09-01",
+        "vendor": "KPMG Lower Gulf",
+        "amount_aed": 4907.48,
+        "description": "Consulting payment"
+      },
+      {
+        "invoice_no": "INV-001887",
+        "date": "2025-09-06",
+        "vendor": "KPMG Lower Gulf",
+        "amount_aed": 3131.32,
+        "description": "Consulting payment"
+      },
+      {
+        "invoice_no": "INV-001889",
+        "date": "2025-09-19",
+        "vendor": "Gulf Advisory",
+        "amount_aed": 413.66,
+        "description": "Consulting payment"
+      }
+    ]
+  },
+  {
+    "case_id": 3,
+    "month": "2025-07",
+    "department": "Sales",
+    "account": "Travel",
+    "budget_aed": 14500.0,
+    "actual_aed": 31275.52,
+    "variance_pct": 115.69,
+    "rules_triggered": "Large variance (+115.7%) | Statistical outlier (z=3.16) | Round-number payment AED 17,400 (Emirates Travel)",
+    "last_3_months_avg_actual": 14396.41,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-001329",
+        "date": "2025-07-01",
+        "vendor": "Emirates Travel",
+        "amount_aed": 17400.0,
+        "description": "Europe client roadshow flights"
+      },
+      {
+        "invoice_no": "INV-001323",
+        "date": "2025-07-25",
+        "vendor": "Etihad Corporate",
+        "amount_aed": 6153.74,
+        "description": "Travel payment"
+      },
+      {
+        "invoice_no": "INV-001325",
+        "date": "2025-07-12",
+        "vendor": "Etihad Corporate",
+        "amount_aed": 3123.39,
+        "description": "Travel payment"
+      },
+      {
+        "invoice_no": "INV-001326",
+        "date": "2025-07-14",
+        "vendor": "Emirates Travel",
+        "amount_aed": 2827.9,
+        "description": "Travel payment"
+      },
+      {
+        "invoice_no": "INV-001324",
+        "date": "2025-07-30",
+        "vendor": "Emirates Travel",
+        "amount_aed": 1416.09,
+        "description": "Travel payment"
+      }
+    ]
+  },
+  {
+    "case_id": 4,
+    "month": "2025-06",
+    "department": "IT",
+    "account": "Software Licenses",
+    "budget_aed": 15700.0,
+    "actual_aed": 27940.9,
+    "variance_pct": 77.97,
+    "rules_triggered": "Large variance (+78.0%) | Statistical outlier (z=3.16) | Duplicate invoice INV-000960",
+    "last_3_months_avg_actual": 16197.23,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-000960",
+        "date": "2025-06-02",
+        "vendor": "Microsoft",
+        "amount_aed": 12602.94,
+        "description": "Software Licenses payment"
+      },
+      {
+        "invoice_no": "INV-001179",
+        "date": "2025-06-24",
+        "vendor": "Salesforce",
+        "amount_aed": 11554.48,
+        "description": "Software Licenses payment"
+      },
+      {
+        "invoice_no": "INV-001178",
+        "date": "2025-06-11",
+        "vendor": "Microsoft",
+        "amount_aed": 2433.76,
+        "description": "Software Licenses payment"
+      },
+      {
+        "invoice_no": "INV-001180",
+        "date": "2025-06-21",
+        "vendor": "Salesforce",
+        "amount_aed": 1192.95,
+        "description": "Software Licenses payment"
+      },
+      {
+        "invoice_no": "INV-001177",
+        "date": "2025-06-26",
+        "vendor": "Microsoft",
+        "amount_aed": 156.77,
+        "description": "Software Licenses payment"
+      }
+    ]
+  },
+  {
+    "case_id": 5,
+    "month": "2025-03",
+    "department": "Marketing",
+    "account": "Marketing Spend",
+    "budget_aed": 29500.0,
+    "actual_aed": 52419.27,
+    "variance_pct": 77.69,
+    "rules_triggered": "Large variance (+77.7%) | Statistical outlier (z=3.12) | Round-number payment AED 23,600 (Gulf Ads LLC)",
+    "last_3_months_avg_actual": 29980.72,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-000484",
+        "date": "2025-03-20",
+        "vendor": "Gulf Ads LLC",
+        "amount_aed": 23600.0,
+        "description": "Ramadan campaign extra media buy"
+      },
+      {
+        "invoice_no": "INV-000482",
+        "date": "2025-03-16",
+        "vendor": "Gulf Ads LLC",
+        "amount_aed": 12210.67,
+        "description": "Marketing Spend payment"
+      },
+      {
+        "invoice_no": "INV-000480",
+        "date": "2025-03-30",
+        "vendor": "Dubai Media House",
+        "amount_aed": 9659.35,
+        "description": "Marketing Spend payment"
+      },
+      {
+        "invoice_no": "INV-000481",
+        "date": "2025-03-15",
+        "vendor": "Social Boost FZE",
+        "amount_aed": 6465.92,
+        "description": "Marketing Spend payment"
+      },
+      {
+        "invoice_no": "INV-000483",
+        "date": "2025-03-01",
+        "vendor": "Social Boost FZE",
+        "amount_aed": 483.33,
+        "description": "Marketing Spend payment"
+      }
+    ]
+  },
+  {
+    "case_id": 6,
+    "month": "2025-10",
+    "department": "Finance",
+    "account": "Office Supplies",
+    "budget_aed": 3300.0,
+    "actual_aed": 893.92,
+    "variance_pct": -72.91,
+    "rules_triggered": "Large variance (-72.9%) | Statistical outlier (z=-3.05)",
+    "last_3_months_avg_actual": 3261.04,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-002187",
+        "date": "2025-10-12",
+        "vendor": "Office Depot",
+        "amount_aed": 391.47,
+        "description": "Office Supplies payment"
+      },
+      {
+        "invoice_no": "INV-002183",
+        "date": "2025-10-15",
+        "vendor": "Staples UAE",
+        "amount_aed": 231.93,
+        "description": "Office Supplies payment"
+      },
+      {
+        "invoice_no": "INV-002185",
+        "date": "2025-10-28",
+        "vendor": "Staples UAE",
+        "amount_aed": 132.78,
+        "description": "Office Supplies payment"
+      },
+      {
+        "invoice_no": "INV-002186",
+        "date": "2025-10-28",
+        "vendor": "Office Depot",
+        "amount_aed": 101.67,
+        "description": "Office Supplies payment"
+      },
+      {
+        "invoice_no": "INV-002184",
+        "date": "2025-10-04",
+        "vendor": "Staples UAE",
+        "amount_aed": 36.07,
+        "description": "Office Supplies payment"
+      }
+    ]
+  },
+  {
+    "case_id": 7,
+    "month": "2025-08",
+    "department": "Operations",
+    "account": "Utilities",
+    "budget_aed": 10300.0,
+    "actual_aed": 16417.68,
+    "variance_pct": 59.39,
+    "rules_triggered": "Large variance (+59.4%) | Statistical outlier (z=2.95)",
+    "last_3_months_avg_actual": 10835.38,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-001705",
+        "date": "2025-08-04",
+        "vendor": "DEWA",
+        "amount_aed": 6180.0,
+        "description": "Summer cooling emergency repair"
+      },
+      {
+        "invoice_no": "INV-001702",
+        "date": "2025-08-24",
+        "vendor": "DEWA",
+        "amount_aed": 5368.21,
+        "description": "Utilities payment"
+      },
+      {
+        "invoice_no": "INV-001701",
+        "date": "2025-08-10",
+        "vendor": "Etisalat",
+        "amount_aed": 2026.98,
+        "description": "Utilities payment"
+      },
+      {
+        "invoice_no": "INV-001700",
+        "date": "2025-08-13",
+        "vendor": "DEWA",
+        "amount_aed": 1469.66,
+        "description": "Utilities payment"
+      },
+      {
+        "invoice_no": "INV-001704",
+        "date": "2025-08-03",
+        "vendor": "Etisalat",
+        "amount_aed": 1333.11,
+        "description": "Utilities payment"
+      }
+    ]
+  },
+  {
+    "case_id": 8,
+    "month": "2025-12",
+    "department": "Sales",
+    "account": "Salaries",
+    "budget_aed": 118500.0,
+    "actual_aed": 147893.23,
+    "variance_pct": 24.8,
+    "rules_triggered": "Large variance (+24.8%) | Statistical outlier (z=2.65)",
+    "last_3_months_avg_actual": 121492.04,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-002409",
+        "date": "2025-12-18",
+        "vendor": "Payroll Run",
+        "amount_aed": 59462.53,
+        "description": "Salaries payment"
+      },
+      {
+        "invoice_no": "INV-002410",
+        "date": "2025-12-04",
+        "vendor": "Payroll Run",
+        "amount_aed": 29805.57,
+        "description": "Salaries payment"
+      },
+      {
+        "invoice_no": "INV-002412",
+        "date": "2025-12-18",
+        "vendor": "Payroll Run",
+        "amount_aed": 29625.0,
+        "description": "Year-end bonus payout"
+      },
+      {
+        "invoice_no": "INV-002411",
+        "date": "2025-12-01",
+        "vendor": "Payroll Run",
+        "amount_aed": 29000.13,
+        "description": "Salaries payment"
+      }
+    ]
+  },
+  {
+    "case_id": 9,
+    "month": "2025-12",
+    "department": "HR",
+    "account": "Marketing Spend",
+    "budget_aed": 21200.0,
+    "actual_aed": 18663.51,
+    "variance_pct": -11.96,
+    "rules_triggered": "Large variance (-12.0%)",
+    "last_3_months_avg_actual": 20754.2,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-002523",
+        "date": "2025-12-20",
+        "vendor": "Gulf Ads LLC",
+        "amount_aed": 7598.01,
+        "description": "Marketing Spend payment"
+      },
+      {
+        "invoice_no": "INV-002524",
+        "date": "2025-12-26",
+        "vendor": "Social Boost FZE",
+        "amount_aed": 5504.7,
+        "description": "Marketing Spend payment"
+      },
+      {
+        "invoice_no": "INV-002525",
+        "date": "2025-12-27",
+        "vendor": "Gulf Ads LLC",
+        "amount_aed": 4580.16,
+        "description": "Marketing Spend payment"
+      },
+      {
+        "invoice_no": "INV-002528",
+        "date": "2025-12-06",
+        "vendor": "Social Boost FZE",
+        "amount_aed": 773.1,
+        "description": "Marketing Spend payment"
+      },
+      {
+        "invoice_no": "INV-002526",
+        "date": "2025-12-20",
+        "vendor": "Social Boost FZE",
+        "amount_aed": 185.2,
+        "description": "Marketing Spend payment"
+      }
+    ]
+  },
+  {
+    "case_id": 10,
+    "month": "2025-07",
+    "department": "Sales",
+    "account": "Consulting",
+    "budget_aed": 24500.0,
+    "actual_aed": 21686.14,
+    "variance_pct": -11.49,
+    "rules_triggered": "Large variance (-11.5%)",
+    "last_3_months_avg_actual": 23413.38,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-001342",
+        "date": "2025-07-21",
+        "vendor": "Deloitte ME",
+        "amount_aed": 5813.41,
+        "description": "Consulting payment"
+      },
+      {
+        "invoice_no": "INV-001346",
+        "date": "2025-07-02",
+        "vendor": "Deloitte ME",
+        "amount_aed": 5578.75,
+        "description": "Consulting payment"
+      },
+      {
+        "invoice_no": "INV-001341",
+        "date": "2025-07-06",
+        "vendor": "KPMG Lower Gulf",
+        "amount_aed": 5240.86,
+        "description": "Consulting payment"
+      },
+      {
+        "invoice_no": "INV-001344",
+        "date": "2025-07-27",
+        "vendor": "Deloitte ME",
+        "amount_aed": 3776.53,
+        "description": "Consulting payment"
+      },
+      {
+        "invoice_no": "INV-001343",
+        "date": "2025-07-17",
+        "vendor": "Deloitte ME",
+        "amount_aed": 693.65,
+        "description": "Consulting payment"
+      }
+    ]
+  },
+  {
+    "case_id": 11,
+    "month": "2025-01",
+    "department": "Sales",
+    "account": "Rent",
+    "budget_aed": 29100.0,
+    "actual_aed": 32079.25,
+    "variance_pct": 10.24,
+    "rules_triggered": "Large variance (+10.2%)",
+    "last_3_months_avg_actual": null,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-000018",
+        "date": "2025-01-04",
+        "vendor": "Emaar Properties",
+        "amount_aed": 24253.69,
+        "description": "Rent payment"
+      },
+      {
+        "invoice_no": "INV-000019",
+        "date": "2025-01-13",
+        "vendor": "Emaar Properties",
+        "amount_aed": 4848.01,
+        "description": "Rent payment"
+      },
+      {
+        "invoice_no": "INV-000020",
+        "date": "2025-01-12",
+        "vendor": "Emaar Properties",
+        "amount_aed": 1744.19,
+        "description": "Rent payment"
+      },
+      {
+        "invoice_no": "INV-000017",
+        "date": "2025-01-07",
+        "vendor": "Emaar Properties",
+        "amount_aed": 1233.36,
+        "description": "Rent payment"
+      }
+    ]
+  },
+  {
+    "case_id": 12,
+    "month": "2025-05",
+    "department": "IT",
+    "account": "Software Licenses",
+    "budget_aed": 16100.0,
+    "actual_aed": 16131.16,
+    "variance_pct": 0.19,
+    "rules_triggered": "Duplicate invoice INV-000960",
+    "last_3_months_avg_actual": 16388.75,
+    "top_transactions": [
+      {
+        "invoice_no": "INV-000960",
+        "date": "2025-05-31",
+        "vendor": "Microsoft",
+        "amount_aed": 12602.94,
+        "description": "Software Licenses payment"
+      },
+      {
+        "invoice_no": "INV-000963",
+        "date": "2025-05-02",
+        "vendor": "Microsoft",
+        "amount_aed": 2749.8,
+        "description": "Software Licenses payment"
+      },
+      {
+        "invoice_no": "INV-000962",
+        "date": "2025-05-22",
+        "vendor": "Salesforce",
+        "amount_aed": 595.03,
+        "description": "Software Licenses payment"
+      },
+      {
+        "invoice_no": "INV-000961",
+        "date": "2025-05-05",
+        "vendor": "Adobe",
+        "amount_aed": 183.39,
+        "description": "Software Licenses payment"
+      }
+    ]
+  }
+]

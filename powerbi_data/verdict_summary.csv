@@ -1,0 +1,6 @@
+verdict,severity,cases,total_variance_aed
+Overspend,Medium,4,55266.0
+Likely false positive,Low,3,-5319.0
+Overspend,High,3,122755.0
+Duplicate payment,High,1,12241.0
+Underspend / missing invoice,Medium,1,-2406.0
